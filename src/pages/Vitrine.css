@@ -1,0 +1,86 @@
+.vitrine {
+  max-width: 1200px;
+  margin: 0 auto; 
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.vitrine h1 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #472b2b;
+}
+
+.produtos-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  justify-content: center; 
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.card h2 {
+  font-size: 20px;
+  margin: 10px 0;
+  color: #222;
+}
+
+.card p {
+  margin: 5px 0;
+  font-size: 15px;
+  color: #754444;
+}
+
+.card .preco {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0088ff;
+}
+
+.card .btn-detalhes {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 18px;
+  background: #0066ff;
+  color: rgb(255, 255, 255);
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.card .btn-detalhes:hover {
+  background: #004dc1;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0a0a0a; 
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}

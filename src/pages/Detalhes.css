@@ -1,0 +1,65 @@
+.detalhes-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #0d0d0d;
+  color: white;
+  border-radius: 18px;
+  border: 2px solid #003cff;
+  box-shadow: 0 0 20px #0040ff;
+  display: flex;
+  gap: 40px;
+}
+
+.detalhes-container img {
+  width: 450px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid #004cff;
+}
+
+.info {
+  flex: 1;
+}
+
+.info h2 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+  text-shadow: 0 0 10px #0040ff;
+}
+
+.descricao {
+  margin-bottom: 20px;
+  opacity: 0.85;
+  line-height: 1.6;
+}
+
+.preco-detalhes {
+  font-size: 1.8rem;
+  color: #58a6ff;
+  margin-bottom: 10px;
+}
+
+.estoque-detalhes,
+.avaliacao-detalhes {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.btn-voltar {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #003cff;
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+  border: 2px solid #0050ff;
+}
+
+.btn-voltar:hover {
+  background: #005bff;
+  transform: scale(1.05);
+}

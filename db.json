@@ -1,0 +1,76 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Placa de Vídeo RTX 3060 12GB",
+      "preco": 2499.90,
+      "descricao": "Placa de vídeo NVIDIA RTX 3060 com 12GB GDDR6, excelente para jogos em Full HD e 2K.",
+      "imagem": "https://m.media-amazon.com/images/I/61jN35sc4jS._AC_UF894,1000_QL80_.jpg",
+      "estoque": 12,
+      "avaliacao": 4.8
+    },
+    {
+      "id": 2,
+      "nome": "Processador AMD Ryzen 5 5600G",
+      "preco": 899.00,
+      "descricao": "Processador AMD Ryzen 5 com gráficos integrados Vega 7, ideal para PCs de entrada.",
+      "imagem": "https://m.media-amazon.com/images/I/61vGQNUEsGL._AC_SL1200_.jpg",
+      "estoque": 25,
+      "avaliacao": 4.7
+    },
+    {
+      "id": 3,
+      "nome": "SSD NVMe Kingston 1TB",
+      "preco": 399.90,
+      "descricao": "SSD NVMe Kingston 1TB com alta velocidade de leitura e gravação.",
+      "imagem": "https://images7.kabum.com.br/produtos/fotos/sync_mirakl/633107/xlarge/SSD-Kingston-1TB-Nv3-M-2-Nvme-PCIe-4-Leitura-6000MB-s-Grava-o-4000MB-s-Ultra-R-pido-Snv3s-1000g_1763138629.jpg",
+      "estoque": 40,
+      "avaliacao": 4.9
+    },
+    {
+      "id": 4,
+      "nome": "Placa-Mãe ASUS B550M Gaming",
+      "preco": 799.90,
+      "descricao": "Placa-mãe ASUS B550M com suporte a processadores Ryzen de 3ª, 4ª e 5ª geração.",
+      "imagem": "https://img.terabyteshop.com.br/produto/g/placa-mae-asus-tuf-gaming-b550m-plus-chipset-b550-amd-am4-matx-ddr4_207161.jpg",
+      "estoque": 18,
+      "avaliacao": 4.6
+    },
+    {
+      "id": 5,
+      "nome": "Memória RAM Corsair Vengeance DDR4 16GB 3200MHz",
+      "preco": 349.99,
+      "descricao": "Módulo de memória DDR4 16GB Corsair, ideal para jogos e multitarefas.",
+      "imagem": "https://cdn.dooca.store/559/products/4-562_640x640+fill_ffffff.png?v=1736792475&webp=0",
+      "estoque": 35,
+      "avaliacao": 4.9
+    },
+    {
+      "id": 6,
+      "nome": "Fonte Corsair 650W 80 Plus Bronze",
+      "preco": 449.00,
+      "descricao": "Fonte de alimentação Corsair 650W com eficiência 80 Plus Bronze.",
+      "imagem": "https://images6.kabum.com.br/produtos/fotos/516056/fonte-corsair-cx-series-cx650-650w-80-plus-bronze-sem-cabo-preto-cp-9020278-br_1714483460_gg.jpg",
+      "estoque": 20,
+      "avaliacao": 4.8
+    },
+    {
+      "id": 7,
+      "nome": "Cooler Master Hyper 212 RGB",
+      "preco": 199.90,
+      "descricao": "Cooler para processador com excelente dissipação térmica e RGB.",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnHTzRCobdZtFdHag6rwG8YupYI4emstVTRA&s",
+      "estoque": 14,
+      "avaliacao": 4.7
+    },
+    {
+      "id": 8,
+      "nome": "Gabinete Gamer Redragon RGB",
+      "preco": 299.90,
+      "descricao": "Gabinete com lateral em vidro temperado e iluminação RGB.",
+      "imagem": "https://images5.kabum.com.br/produtos/fotos/110045/gabinete-gamer-redragon-grapple-mid-tower-rgb-lateral-em-vidro-gc-607bk_1668180193_gg.jpg",
+      "estoque": 10,
+      "avaliacao": 4.5
+    }
+  ]
+}
